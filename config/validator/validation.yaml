@@ -1,0 +1,22 @@
+App\Entity\Location:
+    properties:
+        city:
+          - NotBlank:
+                message: 'This field cannot be empty. Write a city'
+        country:
+           - NotBlank:
+                message: 'This field cannot be empty. Write a country'
+        latitude:
+           - NotBlank:
+                message: 'Latitude is required'
+           - Range:
+                min: -90
+                max: 90
+                notInRangeMessage: 'Latitude must be in range (-90, 90)'
+        longtitude:
+           - NotBlank:
+                message: 'longitude is required'
+           - Range:
+                min: -180
+                max: 180
+                notInRangeMessage: 'Longitude must be in range (-180, 180)'
